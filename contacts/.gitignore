@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Django stuff
+db.sqlite3
+*.log
+*.pot
+*.pyc
+*.pyo
+*.mo
+*.db
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+
+# Migrations
+**/migrations/**
+
+# Environment variables
+.env
