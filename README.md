@@ -1,7 +1,7 @@
 # 📇 Django Contacts App
 
 A simple and user-friendly contact management application built with **Django**.  
-This app allows you to **add, edit, view, and delete** contacts — a perfect beginner-friendly CRUD project to practice Django fundamentals.
+This app allows you to **add, edit, view, and delete** contacts  a perfect beginner-friendly CRUD project to practice Django fundamentals.
 
 ---
 
